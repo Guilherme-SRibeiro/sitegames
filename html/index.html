@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PixelForge Studios</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Roboto:wght@300;400;500&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            PixelForge
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#games">Jogos</a></li>
+            <li><a href="#community">Comunidade</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </ul>
+
+        <div class="buttons">
+            <button id="themeBtn">🌙</button>
+
+            <div class="hamburger" id="hamburger">
+                ☰
+            </div>
+        </div>
+
+    </nav>
+</header>
+
+<main>
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+        <h1>PixelForge Studios</h1>
+
+        <p>
+            Forjando Mundos, Criando Aventuras
+        </p>
+        
+        <a href="#games" class="btn">
+            Conheça nossos Jogos
+        </a>
+    </div>
+
+</section>
+
+<section id="games">
+
+    <h2>Catálogo de Jogos</h2>
+
+    <div class="filtros">
+
+        <button onclick="filtrarJogos('rpg')">RPG</button>
+
+        <button onclick="filtrarJogos('acao')">Ação</button>
+
+        <button onclick="filtrarJogos('terror')">Terror</button>
+
+        <button onclick="filtrarJogos('corrida')">Corrida</button>
+
+        <button onclick="filtrarJogos('todos')">Todos</button>
+
+    </div>
+
+    <div class="games-grid">
+
+        <div class="card jogo rpg">
+            <img src="../img/rpg.avif" alt="Elden Ring">
+            <h3>Elden Ring</h3>
+
+            <iframe
+            src="https://www.youtube.com/embed/E3Huy2cdih0"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="card jogo rpg">
+            <img src="../img/thewitcher.avif" alt="The Witcher 3">
+            <h3>The Witcher 3</h3>
+
+            <iframe
+            src="https://www.youtube.com/embed/c0i88t0Kacs"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="card jogo acao">
+            <img src="../img/gta.png" alt="GTA V">
+            <h3>GTA V</h3>
+
+            <iframe
+            src="https://www.youtube.com/embed/QkkoHAzjnUs"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="card jogo acao">
+            <img src="../img/rdr2.avif" alt="Red Dead Redemption 2">
+            <h3>Red Dead Redemption 2</h3>
+
+            <iframe
+            src="https://www.youtube.com/embed/gmA6MrX81z4"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="card jogo terror">
+            <img src="../img/re4.avif" alt="Resident Evil 4">
+            <h3>Resident Evil 4</h3>
+
+            <iframe
+            src="https://www.youtube.com/embed/j5Ic2z3_xp0"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="card jogo terror">
+            <img src="../img/outlast.avif" alt="Outlast">
+            <h3>Outlast</h3>
+
+            <iframe
+            src="https://www.youtube.com/embed/uKA-IA4locM"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="card jogo corrida">
+            <img src="../img/fh5.avif" alt="Forza Horizon 5">
+            <h3>Forza Horizon 5</h3>
+
+            <iframe
+            src="https://www.youtube.com/embed/FYH9n37B7Yw"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="card jogo corrida">
+            <img src="../img/nfs.avif" alt="Need For Speed Heat">
+            <h3>Need For Speed Heat</h3>
+
+            <iframe
+            src="https://www.youtube.com/embed/9ewiJJe_nYI"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="community">
+
+    <h2>Comunidade</h2>
+
+    <div class="testimonials">
+
+        <div class="testimonial">
+            ⭐⭐⭐⭐⭐
+            <p>"Um dos melhores estúdios indie que acompanho."</p>
+            <h4>Lucas</h4>
+        </div>
+
+        <div class="testimonial">
+            ⭐⭐⭐⭐⭐
+            <p>"RDR 2 é simplesmente viciante."</p>
+            <h4>Amanda</h4>
+        </div>
+
+        <div class="testimonial">
+            ⭐⭐⭐⭐⭐
+            <p>"Visual incrível e ótima trilha sonora."</p>
+            <h4>Rafael</h4>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contato</h2>
+
+    <form id="contactForm">
+
+        <input
+        type="text"
+        id="nome"
+        placeholder="Seu nome">
+
+        <input
+        type="email"
+        id="email"
+        placeholder="Seu e-mail">
+
+        <textarea
+        id="mensagem"
+        rows="5"
+        placeholder="Digite sua mensagem"></textarea>
+
+        <button type="submit">
+            Enviar
+        </button>
+
+    </form>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>Instagram | Discord | YouTube</p>
+
+    <p>contato@pixelforge.com</p>
+
+    <p>© 2026 PixelForge Studios</p>
+
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>
